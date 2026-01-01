@@ -778,8 +778,8 @@
                                 <strong>Merci pour votre confiance !</strong>
                             </p>
                             <p class="text-sm">
-                                📍 BIJUVIA SARL • 123 Avenue Mohammed V, Casablanca<br>
-                                📞 +212 522 123 456 • 📧 contact@bijuvia.com
+                                📍 BIJUVIA SARL • 47 Rue Peronne,Belvedere, Casablanca<br>
+                                📞 +212 654 096 337 • 📧 bijuviabuisns05@gmail.com
                             </p>
                         </div>
                         

@@ -449,15 +449,15 @@
                         </h3>
                         
                         <div class="space-y-4">
-                            <a href="mailto:contact@bijuvia.com?subject=Commande #<?php echo $order['id']; ?>" 
+                            <a href="mailto:bijuviabuisns05@gmail.com?subject=Commande #<?php echo $order['id']; ?>" 
                                class="w-full inline-flex items-center justify-center px-6 py-3 border-2 border-primary-200 text-primary-700 font-medium rounded-2xl btn-modern">
                                 <i class="fas fa-envelope mr-3"></i>
                                 Contacter le support
                             </a>
                             
                             <div class="text-center text-sm text-neutral-500">
-                                <p>📞 +212 522 123 456</p>
-                                <p>📧 contact@bijuvia.com</p>
+                                <p>📞 +212 654 096 337</p>
+                                <p>📧 bijuviabuisns05@gmail.com</p>
                             </div>
                         </div>
                     </div>
@@ -598,7 +598,7 @@
 
                     <div class="text-center text-neutral-500 text-sm">
                         <p>🙏 Merci pour votre confiance !</p>
-                        <p class="mt-2">📍 123 Avenue Mohammed V, Casablanca • 📞 +212 522 123 456</p>
+                        <p class="mt-2">📍 47 Rue Peronne,Belvedere, Casablanca • 📞 +212 654 096 337</p>
                     </div>
                 </div>
             `;

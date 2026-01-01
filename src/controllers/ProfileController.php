@@ -502,8 +502,8 @@ function generateUserInvoicePDF($order)
             <div class="footer">
                 <p><strong>🙏 Merci pour votre confiance !</strong></p>
                 <p style="margin-top: 0.5rem;">
-                    📍 BIJUVIA SARL • 123 Avenue Mohammed V, Casablanca<br>
-                    📞 +212 522 123 456 • 📧 contact@bijuvia.com
+                    📍 BIJUVIA SARL • 47 Rue Peronne,Belvedere, Casablanca<br>
+                    📞 +212 654 096 337 • 📧 bijuviabuisns05@gmail.com
                 </p>
                 <p style="margin-top: 1rem; font-size: 0.875rem;">
                     Cette facture a été générée automatiquement le ' . date('d/m/Y à H:i') . '

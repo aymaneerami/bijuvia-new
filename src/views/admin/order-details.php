@@ -432,8 +432,8 @@
                                 <p><strong>BIJUVIA SARL</strong></p>
                                 <p>123 Avenue Mohammed V</p>
                                 <p>Casablanca, Maroc</p>
-                                <p>Tél: +212 522 123 456</p>
-                                <p>Email: contact@bijuvia.com</p>
+                                <p>Tél: +212 654 096 337</p>
+                                <p>Email: bijuviabuisns05@gmail.com</p>
                             </div>
                         </div>
                     </div>

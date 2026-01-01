@@ -5,10 +5,10 @@ $dotenv = Dotenv\Dotenv::createImmutable(__DIR__ . '/../../');  // Charger le .e
 $dotenv->load();
 
 // Connexion à la base de données avec PDO
-$host = $_ENV['DB_HOST'];
-$dbname = $_ENV['DB_DATABASE'];
-$username = $_ENV['DB_USERNAME'];
-$password = $_ENV['DB_PASSWORD'];
+$host = "localhost"; // Vous pouvez aussi utiliser $_ENV['DB_HOST'] si vous avez défini cette variable dans votre .env
+$dbname = "bijuvia"; // Nom de la base de données
+$username = "root";
+$password = ""; // Mot de passe de la base de données, vide par défaut pour XAMPP
 
 
 try {
